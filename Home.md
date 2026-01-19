@@ -1,10 +1,4 @@
-
-
-## Available Pages
-
-- [Core Model](Core-Model_1373544026.html)
-  - [General Overview](General-Overview_1376872720.html)
-  - [Global Configuration](Global-Configuration_1375898352.html)
+  - [General Overview](General-Overview)
   - [Topics Collection](Topics-Collection_1373557528.html)
   - [Business Cases Collection](Business-Cases-Collection_1373557707.html)
   - [Terms Catalog (Collection)](1373557847.html)
